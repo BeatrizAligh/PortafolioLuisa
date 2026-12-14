@@ -136,3 +136,14 @@
 .sc-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .sc-ctas .sc-cta{margin-top:0}
 .sc-dino-center .sc-ctas{justify-content:center}
+
+/* ===== Web: own brands — Luminal (night purple, orange/cyan accents) and Kurochi (dark teal, pink) ===== */
+.sc-logo{display:block;width:clamp(150px,17vw,230px);height:auto;margin:0 0 22px}
+.sc--luminal{background:radial-gradient(circle at 82% 30%,rgba(0,217,255,.2),transparent 38%),radial-gradient(circle at 12% 88%,rgba(255,138,0,.18),transparent 40%),linear-gradient(160deg,#5b00b8,#3a0078 48%,#1e0f3a)}
+.sc--luminal h2{text-shadow:none}
+.sc--luminal .sc-features h3{color:#ffb800}
+.sc--luminal .sc-cta{background:#ff8a00;color:#1e0f3a}
+.sc--kurochi{background:radial-gradient(circle at 80% 35%,rgba(226,122,166,.24),transparent 42%),linear-gradient(170deg,#1e0f3a 0,#1b2b38 22%,#203644)}
+.sc--kurochi h2{text-shadow:none}
+.sc--kurochi .sc-features h3{color:#f08db6}
+.sc--kurochi .sc-cta{background:#f08db6;color:#1b2b38}

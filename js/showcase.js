@@ -55,7 +55,7 @@
     }
     const logo = section.theme === 'flame' ? '<img class="sc-badge" src="assets/web/flame-logo.webp" alt="The Flame Company" loading="lazy">'
       : section.theme === 'dark' ? '<img class="sc-badge sc-badge--skull" src="assets/web/dardranight-logo.webp" alt="Dardranight Studios" loading="lazy">' : '';
-    const plain = { ...section, logo: '' };
+    const plain = { ...section, logo: section.brandLogo || '' };
     return `${open}${logo}
       <div class="sc-inner">
         <div class="sc-copy sc-reveal">${copyBlock(plain, copy)}</div>
